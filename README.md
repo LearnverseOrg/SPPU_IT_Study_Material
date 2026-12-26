@@ -1,13 +1,12 @@
 <p align="center">
   <a href="https://learnverxe.com" target="_blank" rel="noopener">
-    <img src="http://learnverxe.com/banner.png" alt="Learnverxe banner" width="100%" />
+    <img src="https://learnverxe.vercel.app/banner.png" alt="Learnverxe banner" width="100%" />
   </a>
 </p>
 
 ---
 
-**All SPPU IT study material has moved to [Learnverse](https://learnverxe.com).**
+## 📚 Explore the Interactive Web Platform
+Visit **[https://learnverxe.vercel.app](https://learnverxe.vercel.app)** for organized notes, PYQs, textbooks, and study material across CS, IT, and ENTC branches.
 
-Join our Telegram community: [https://t.me/sppuinformationtechnology](https://t.me/sppuinformationtechnology)
-
-> This repository is now an archive. For the latest notes, PDFs and updates, please visit Learnverxe.com
+*This repository remains actively maintained alongside the web platform—feel free to open issues or submit PRs for new study resources!*
